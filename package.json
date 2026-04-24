@@ -1,6 +1,7 @@
 {
-  "name": "sekolah",
+  "name": "sekola",
+  "version": "1.0.0",
   "scripts": {
-    "start": "php -S 0.0.0.0:$PORT"
+    "vercel-build": "echo hello"
   }
 }

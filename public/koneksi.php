@@ -3,11 +3,12 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-$host = getenv('MYSQLHOST') ?: 'localhost';
-$port = getenv('MYSQLPORT') ?: '3306';
-$user = getenv('MYSQLUSER') ?: 'root';
-$pass = getenv('MYSQLPASSWORD') ?: '';
-$dbname = getenv('MYSQLDATABASE') ?: 'ekstrakurikuler';
+// Gunakan database eksternal (contoh: PlanetScale, Aiven, atau ClearDB)
+$host = getenv('DB_HOST') ?: 'your-db-host.com';
+$user = getenv('DB_USER') ?: 'your-username';
+$pass = getenv('DB_PASS') ?: 'your-password';
+$dbname = getenv('DB_NAME') ?: 'your-database';
+$port = getenv('DB_PORT') ?: 3306;
 
 $koneksi = mysqli_connect($host, $user, $pass, $dbname, (int)$port);
 
