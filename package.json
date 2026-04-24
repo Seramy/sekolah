@@ -1,6 +1,5 @@
 {
-  "name": "sekolah-ekskul",
-  "version": "1.0.0",
+  "name": "sekolah",
   "scripts": {
     "start": "php -S 0.0.0.0:$PORT"
   }
